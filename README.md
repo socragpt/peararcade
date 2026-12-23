@@ -1,10 +1,11 @@
 # Pear Arcade
 
-A small collection of browser games. Duck ascending is the first one, and more games will be added here.
+A small collection of browser games. More games will be added here.
 
 | Game | Status |
 | --- | --- |
 | [Duck ascending](#duck-ascending) | Playable |
+| [Late Checkout](#late-checkout) | Playable |
 
 ## Duck ascending
 
@@ -32,3 +33,34 @@ Open `index.html` in a browser. There is nothing to install or build. The letter
 ### Code
 
 All of Duck ascending is in `index.html`: plain HTML, CSS and JavaScript, drawn on a canvas with no image files or libraries. Sounds are generated with Web Audio.
+
+## Late Checkout
+
+![Late Checkout gameplay: climbing a hill of rolling pins, riding a water slide past grumpy ducks, and hopping rooftop signs](media/late-checkout.jpg)
+
+A 3D obstacle course in a hotel. Mr. Mothbury, the moth who runs it, loves his guests so much that he hid the way out. Hop, dodge and puzzle through 24 rooms on six floors, racing five computer-controlled guests.
+
+### Play
+
+Open `late-checkout/index.html` in a browser. There is nothing to install or build, and it works offline.
+
+### Controls
+
+| Input | Action |
+| --- | --- |
+| Arrow keys or WASD, or the on-screen stick | Move |
+| Space, or the Jump button | Jump; press again in the air in Easy mode |
+| Drag (right side of the screen on touch) | Look around |
+| P or Esc | Pause |
+
+- A game controller also works where the browser allows it.
+- Room signs and corner landings are checkpoints.
+- After four falls in one room, a button lets you skip it.
+- Dress up sets your name and outfit. Finding the 72 keys unlocks trails.
+- Progress is saved in the browser on each device.
+
+### Code
+
+All of Late Checkout is in `late-checkout/index.html`. It includes [three.js](https://threejs.org) r147 (MIT license) and the Lilita One and Nunito fonts (SIL Open Font License). The game's own code is in the last script; levels are in the section marked `7 rooms`.
+
+When the hotel is finished, the page sends a `late-checkout-score` event that a high-score board can listen for. Search for `ARCADE HOOK`.

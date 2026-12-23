@@ -1,6 +1,14 @@
 # Pear Arcade
 
+A small collection of browser games. Duck ascending is the first one, and more games will be added here.
+
+| Game | Status |
+| --- | --- |
+| [Duck ascending](#duck-ascending) | Playable |
+
 ## Duck ascending
+
+![Duck ascending gameplay: a rubber duck rides bubbles through fairy tales, coloring in the page, then battles an alien duck](media/duck-ascending.gif)
 
 A browser game. You are a toy rubber duck riding soap bubbles out of the bathtub, up through eight fairy tales and into outer space. The world starts as coloring-book line art and fills with gouache paint wherever you go.
 
@@ -23,4 +31,4 @@ Open `index.html` in a browser. There is nothing to install or build. The letter
 
 ### Code
 
-Everything is in `index.html`: plain HTML, CSS and JavaScript, drawn on a canvas with no image files or libraries. Sounds are generated with Web Audio.
+All of Duck ascending is in `index.html`: plain HTML, CSS and JavaScript, drawn on a canvas with no image files or libraries. Sounds are generated with Web Audio.
